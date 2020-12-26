@@ -2,6 +2,7 @@
 
 ### [Episode Index](https://github.com/Kibrael/RPG/wiki/Campaign-Index:-Sediv)
 - [Episode 1](https://github.com/Kibrael/RPG/wiki/Episode-1:-Depart-Pyrsk)
+- [Episode 2](https://github.com/Kibrael/RPG/wiki/Episode-2:-The-Power-of-Castle-Viloc)
 
 ### [Player Characters](https://github.com/Kibrael/RPG/wiki/Player-Characters)
 - [Thorin Greyspear](https://github.com/Kibrael/RPG/wiki/Player-Characters#thorin-greyspear)
