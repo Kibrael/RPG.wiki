@@ -8,7 +8,7 @@
 - [Castilliga](https://github.com/Kibrael/RPG/wiki/Player-Characters#castilliga)
 
 ### [Items of Note](https://github.com/Kibrael/RPG/wiki/Items-of-Sediv)
-- War Pennant of Viloc
+- [War Pennant of Viloc](https://github.com/Kibrael/RPG/wiki/Items-of-Sediv#war-pennant-of-viloc)
 
 ### [Non-Player Characters](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters)
 - [Yrric](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters#yrric)
