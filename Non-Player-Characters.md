@@ -14,7 +14,7 @@ Lord of Viloc, tainted after the harvest ritual.  Known as fair, but rumors of h
 The great grandmother of the Count. She ruled with cruelty until she was overthrown in favor of her younger brother. He crypt was cursed and sealed. She was the last line of necromantic diviners to rule the Viloc lands. Now a banshee that emerges from her crypt when offerings are not made.
 
 ### Gyrn the Trapper:
-New to the town since last harvest, lives past the wood camps, keeps to the old ways, stubborn like his father. respected by the woodsmen, but not their leader Hal or by the Baron Viloc. Doesn't hunt or trap wolves. Knows the old rituals and part of the recipe for MoonFire Dust.
+New to the town since last harvest, lives past the wood camps.
 
 ### Yarra: 
 Gyrn's daughter.
