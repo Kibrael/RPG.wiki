@@ -6,12 +6,11 @@ Robed man encountered with [Erg] in the Helvgen Tomb east of [Castle Viloc]. Had
 ### Erg
 A Sediv Duchy guardsman known for ease of bribery and a moderate amount of drool. 
 
-
 ### Baron Viloc: 
-Lord of Viloc, tainted after the harvest ritual.  Known as fair, but rumors of his contact with the dead are growing 
+Lord of Viloc, known as fair, but rumors of his contact with his ancestors are spreading. 
 
 ### Calla Viloc:
-The great grandmother of the Count. She ruled with cruelty until she was overthrown in favor of her younger brother. He crypt was cursed and sealed. She was the last line of necromantic diviners to rule the Viloc lands. Now a banshee that emerges from her crypt when offerings are not made.
+The great grandmother of the Count. She ruled with cruelty until she was overthrown in favor of her younger brother. 
 
 ### Gyrn the Trapper:
 New to the town since last harvest, lives past the wood camps.
