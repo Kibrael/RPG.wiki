@@ -4,8 +4,8 @@
 - [Episode 1](https://github.com/Kibrael/RPG/wiki/Episode-1:-Depart-Pyrsk)
 
 ### Player Characters
-- [Thorin Greyspear]
-- [Castilliga]
+- [Thorin Greyspear](https://github.com/Kibrael/RPG/wiki/Player-Characters#thorin-greyspear)
+- [Castilliga](https://github.com/Kibrael/RPG/wiki/Player-Characters#castilliga)
 
 ### [Items of Note]()
 - War Pennant of Viloc
