@@ -7,7 +7,7 @@
 - [Thorin Greyspear](https://github.com/Kibrael/RPG/wiki/Player-Characters#thorin-greyspear)
 - [Castilliga](https://github.com/Kibrael/RPG/wiki/Player-Characters#castilliga)
 
-### [Items of Note]()
+### [Items of Note](https://github.com/Kibrael/RPG/wiki/Items-of-Sediv)
 - War Pennant of Viloc
 
 ### [Non-Player Characters](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters)
