@@ -3,7 +3,7 @@
 ### [Episode Index](https://github.com/Kibrael/RPG/wiki/Campaign-Index:-Sediv)
 - [Episode 1](https://github.com/Kibrael/RPG/wiki/Episode-1:-Depart-Pyrsk)
 
-### Player Characters
+### [Player Characters](https://github.com/Kibrael/RPG/wiki/Player-Characters)
 - [Thorin Greyspear](https://github.com/Kibrael/RPG/wiki/Player-Characters#thorin-greyspear)
 - [Castilliga](https://github.com/Kibrael/RPG/wiki/Player-Characters#castilliga)
 
