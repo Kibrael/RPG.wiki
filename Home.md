@@ -10,13 +10,13 @@
 ### [Items of Note]()
 - War Pennant of Viloc
 
-### [Non-Player Characters]
-- Yrric
-- Erg
+### [Non-Player Characters](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters)
+- [Yrric](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters#yrric)
+- [Erg](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters#erg)
 
 
-### Monsters of Note
-- Skevmner
+### [Monsters of Note]
+- [Skevmner]
 
 
 ### Locations
@@ -24,3 +24,6 @@
 - Duchy of Sediv
 - County of Viloc
 - County of Pyrsk
+- [Castle Viloc]
+- [Viloc Crypts]
+- [Tomb of the Helvgen Knight]
