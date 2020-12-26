@@ -4,13 +4,13 @@
 Robed man encountered with [Erg] in the Helvgen Tomb east of [Castle Viloc]. Had a large leather book.
 
 ### Erg
-A Sediv Duchy guardsman known for ease of bribery and a moderate amount of drool. 
+A [Sediv Duchy] guardsman known for ease of bribery and a moderate amount of drool. 
 
 ### Baron Viloc: 
-Lord of Viloc, known as fair, but rumors of his contact with his ancestors are spreading. 
+Lord of [Viloc Barony], known as fair, but rumors of his contact with his ancestors are spreading. 
 
 ### Calla Viloc:
-The great grandmother of the Count. She ruled with cruelty until she was overthrown in favor of her younger brother. 
+The great grandmother of the [Baron Viloc]. She ruled with cruelty until she was overthrown in favor of her younger brother. 
 
 ### Gyrn the Trapper:
 New to the town since last harvest, lives past the wood camps.
@@ -19,13 +19,13 @@ New to the town since last harvest, lives past the wood camps.
 Gyrn's daughter.
 
 ### Hal Halfwolf:
-Guild leader of the Sawmen, savaged by a dire wolf when young. Hates dogs and wolves. Hunts them and has many pelts. Hates Gyrn because Gyrn won't trap wolves or other canines.
+Formerly a soldier of [Sedi]v, now guild leader of the [Viloc Sawmen], savaged by a dire wolf when young. Hates dogs and wolves. Hunts them and has many pelts. 
 
 ### Brooken: 
 Innkeeper of the [Axe Haft] in New Viloc. 
 
 ### Uborn: 
-Miller, runs both the flour and saw mills in New Viloc.
+Miller, runs both the flour and saw mills in [New Viloc].
 
 ### Tegga:
-Uborn's wife, operates the mill and keeps the books.
+[Uborn's] wife, operates the mill and keeps the books.
