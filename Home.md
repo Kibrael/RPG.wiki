@@ -19,11 +19,11 @@
 - [Skevmner](https://github.com/Kibrael/RPG/wiki/Monsters-Index#skevmner)
 
 
-### Locations
-- Kingdom of Lovan
-- Duchy of Sediv
-- County of Viloc
-- County of Pyrsk
-- [Castle Viloc]
-- [Viloc Crypts]
-- [Tomb of the Helvgen Knight]
+### [Locations](https://github.com/Kibrael/RPG/wiki/Locations-Index)
+- [Kingdom of Lovan](https://github.com/Kibrael/RPG/wiki/Locations-Index#kingdom-of-lovan)
+- [Duchy of Sediv](https://github.com/Kibrael/RPG/wiki/Locations-Index#duchy-of-sediv)
+- [County of Viloc](https://github.com/Kibrael/RPG/wiki/Locations-Index#county-of-viloc)
+- [County of Pyrsk](https://github.com/Kibrael/RPG/wiki/Locations-Index#county-of-pyrsk)
+- [Castle Viloc](https://github.com/Kibrael/RPG/wiki/Locations-Index#castle-viloc)
+- [Viloc Crypts](https://github.com/Kibrael/RPG/wiki/Locations-Index#viloc-crypts)
+- [Tomb of the Helvgen Knight](https://github.com/Kibrael/RPG/wiki/Locations-Index#tomb-of-the-helvgen-knight)
