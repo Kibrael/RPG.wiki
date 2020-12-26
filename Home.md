@@ -18,7 +18,7 @@
 
 ### [Monsters of Note](https://github.com/Kibrael/RPG/wiki/Monsters-Index)
 - [Skevmner](https://github.com/Kibrael/RPG/wiki/Monsters-Index#skevmner)
-
+- [Wolfwere](https://github.com/Kibrael/RPG/wiki/Monsters-Index#wolfwere)
 
 ### [Locations](https://github.com/Kibrael/RPG/wiki/Locations-Index)
 - [Kingdom of Lovan](https://github.com/Kibrael/RPG/wiki/Locations-Index#kingdom-of-lovan)
