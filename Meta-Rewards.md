@@ -6,6 +6,8 @@ Activities supporting a campaign can be a powerful tool to keep positive momentu
 
 Rewarding activities that are useful to the game provides a tangible way for players to see the value of their contribution.
 
+Similarly, curses may be applied for actions or behavior that detract from enjoyment and forward progress of the game. Beware splitting the party.
+
 ## Activities and Rewards
 **Activities**
 **Rewards**
