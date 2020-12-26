@@ -1,2 +1,2 @@
-## Episode 1: Castle Viloc
+## Episode 2: Castle Viloc
 ### Game Notes
