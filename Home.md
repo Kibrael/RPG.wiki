@@ -15,8 +15,8 @@
 - [Erg](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters#erg)
 
 
-### [Monsters of Note]
-- [Skevmner]
+### [Monsters of Note](https://github.com/Kibrael/RPG/wiki/Monsters-Index)
+- [Skevmner](https://github.com/Kibrael/RPG/wiki/Monsters-Index#skevmner)
 
 
 ### Locations
