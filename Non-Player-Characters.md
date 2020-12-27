@@ -1,5 +1,10 @@
 ## Index of Non-Player Characters
 
+### Garren
+Armsmen cleric of Sediv. Accompanies Thorin and Castilliga on their task to inventory the livestock and crops of Sediv as the duchy prepares for war.
+
+### 
+
 ### Yrric
 Robed man encountered with [Erg] in the Helvgen Tomb east of [Castle Viloc]. Had a large leather book.
 
