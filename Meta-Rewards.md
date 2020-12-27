@@ -8,17 +8,19 @@ Rewarding activities that are useful to the game provides a tangible way for pla
 
 Similarly, curses may be applied for actions or behavior that detract from enjoyment and forward progress of the game. Beware splitting the party.
 
-## Activities and Rewards
 **Activities**
+Activities are the actions done to earn the reward. 
+
 **Rewards**
-Activities are the actions done to earn the reward. The reward is an in game power or boost given to the player as recognition for their effort.
+The reward is an in game power or boost given to the player as recognition for their effort.
 
 ### Tracking Alacrity Order
 **Activities:**
 - During each combat (or other ordered event) keep track of play order and notify others of their turns.
-
 **Rewards**
 Boon: Once per session, change a combatant's Alacrity position to the position of your choice.
+**Current Holder**
+Castilliga
 
 ### Writing Session Notes
 **Activities**
@@ -33,7 +35,8 @@ Providing clear story focus and direction to other players that moves the game f
 
 **Rewards**
 Boon: Once per session allow a character to reroll a failed test if they are following the plan.
-
+**Current Holder**
+Thorin Greyspear
 
 ## Activities and Curses
 
