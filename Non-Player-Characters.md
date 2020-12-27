@@ -3,7 +3,11 @@
 ### Garren
 Armsmen cleric of Sediv. Accompanies Thorin and Castilliga on their task to inventory the livestock and crops of Sediv as the duchy prepares for war.
 
-### 
+### Svek Forradare
+Thorin's rival who masterminded his ousting from the Sediv Armsmen leadership. He is a lead commander of Duke Sediv's forces.
+
+### Vins Hraldec
+Thorin's trainer and friend. He was powerless to stop Thorin's removal and has withdrawn from his role as Arms Master of Sediv. He has taken over Thorin's old quarters, drinking heavily to hide from what Sediv is becoming.
 
 ### Yrric
 Robed man encountered with [Erg] in the Helvgen Tomb east of [Castle Viloc]. Had a large leather book.
