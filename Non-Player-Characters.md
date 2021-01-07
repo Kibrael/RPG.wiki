@@ -1,5 +1,11 @@
 ## Index of Non-Player Characters
 
+### Gorsk
+Armsman of Sediv. Respects Thorin and gave warning at the Sediv/Viloc army camp outside of Castle Viloc. 
+
+### Oradar Hvryskin
+Second in command of Sediv forces. Loyal to Svek Forradare, Thorin's blood enemy. Seen commanding the forces at the Sediv encampment at Castle Viloc, he sent the group on a suicide scouting mission.
+
 ### Garren
 Armsmen cleric of Sediv. Accompanies Thorin and Castilliga on their task to inventory the livestock and crops of Sediv as the duchy prepares for war.
 
