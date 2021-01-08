@@ -1,8 +1,8 @@
 ## Game Title: [Då Som Nu För Alltid](https://www.youtube.com/watch?v=bubOcI11sps) (Then As Now Forever)
 
 ### [Episode Index](https://github.com/Kibrael/RPG/wiki/Campaign-Index:-Sediv)
-- [Episode 1](https://github.com/Kibrael/RPG/wiki/Episode-1:-Depart-Pyrsk)
-- [Episode 2](https://github.com/Kibrael/RPG/wiki/Episode-2:-The-Power-of-Castle-Viloc)
+- [Episode 1](https://github.com/Kibrael/RPG/wiki/Episode-1-Some-Rise-Hungry)
+- [Episode 2](https://github.com/Kibrael/RPG/wiki/Episode-2-Power-of-Viloc)
 
 ### [Player Characters](https://github.com/Kibrael/RPG/wiki/Player-Characters)
 - [Thorin Greyspear](https://github.com/Kibrael/RPG/wiki/Player-Characters#thorin-greyspear)
