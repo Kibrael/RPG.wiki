@@ -69,18 +69,18 @@
 - Combat Style: Ranged Tier 1) Rapid Shot
 - Favored Enemy:
 
-Equipment:
-Backpack
-Oilskin
-Herb Pack
-Knife
-Chalk
-Candle x3 (hexbane infused)
-Waterskin x2
-Rations x5 days
-Money Pouch
-Oil Stone
-Tinderbox & Striker
-Rope 50'
-Small winter gourd carved with a jagged smile
+**Equipment**
+- Backpack
+- Oilskin
+- Herb Pack
+- Knife
+- Chalk
+- Candle x3 (hexbane infused)
+- Waterskin x2
+- Rations x5 days
+- Money Pouch
+- Oil Stone
+- Tinderbox & Striker
+- Rope 50'
+- Small winter gourd carved with a jagged smile
 
