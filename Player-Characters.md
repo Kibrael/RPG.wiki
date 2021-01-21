@@ -3,47 +3,52 @@
 ### Thorin Greyspear
 
 ### Castilliga
-Strength: 12
-Dexterity: 16
-Constitution: 18
-Intelligence: 14
-Wisdom: 10
-Charisma: 14
+**Attributes**
+- Strength: 12  
+- Dexterity: 16  
+- Constitution: 18  
+- Intelligence: 14
+- Wisdom: 10
+- Charisma: 14
 
-Race: human
-Class: Ranger
-Level: 2
-Hair: Black & Green
-Eyes: Black
-Height: 5' 8"
-Weight: 150
-Sex: Female
-Age: 30
-Alignment: Good
-Animal Friends
-Initiative: 7
+**Description**
+- Race: human
+- Class: Ranger
+- Level: 2
+- Hair: Black & Green
+- Eyes: Black
+- Height: 5' 8"
+- Weight: 150
+- Sex: Female
+- Age: 30
+- Alignment: Good
+- Animal Friends
 
-Armor Class: 17 or 14 (chain shirt 4, dexterity 3)
-HP: 24
-Base Attack: 2
-Melee: 4
-Ranged: 5
-Longbow: 6
+**Combat**
+- Armor Class: 17 or 14 (chain shirt 4, dexterity 3)
+- HP: 24
+- Initiative: 7
+- Base Attack: 2
+- Melee: 4
+- Ranged: 5
+- Longbow: 6
 
-Weapons:
-Composite Longow: Att) 6, Dmg) d8 20/X3
-Boar Spear: Att) 4 Dmg) d8+1 19-20/X2
-Iron Longsword of Ancient Viloc: Att) 4 Dmg) d8+2 19-20/X3 (cold iron)
-Dagger (4): Att) 4 Dmg) d4+1 19-20/X2
+**Weapons**
+- Composite Longow: Att) 6, Dmg) d8 20/X3
+- Boar Spear: Att) 4 Dmg) d8+1 19-20/X2
+- Iron Longsword of Ancient Viloc: Att) 4 Dmg) d8+2 19-20/X3 (cold iron)
+- Dagger (4): Att) 4 Dmg) d4+1 19-20/X2
 
-Fortitude: 6
-Reflex: 3
-Will: 0
+**Saves**
+- Fortitude: 6
+- Reflex: 3
+- Will: 0
 
-Platinum:
-Gold: 15
-Silver: 30
-Copper: 28
+**Money**
+- Platinum:
+- Gold: 15
+- Silver: 30
+- Copper: 28
 
 |Skill|Rank|Stat|Items|Misc|Total|
 |-----|----|----|-----|----|-----|
@@ -56,13 +61,13 @@ Copper: 28
 |Knowledge Nature|5|2|||7|
 |Survival|5|0|||5|
 
-Feats:
-Track
-Wild Empathy
-Improved Initiative
-Weapon Focus: Longbow
-Combat Style: Ranged Tier 1) Rapid Shot
-Favored Enemy:
+**Feats**
+- Track
+- Wild Empathy
+- Improved Initiative
+- Weapon Focus: Longbow
+- Combat Style: Ranged Tier 1) Rapid Shot
+- Favored Enemy:
 
 Equipment:
 Backpack
