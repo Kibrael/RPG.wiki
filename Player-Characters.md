@@ -68,6 +68,10 @@
 - Weapon Focus: Longbow
 - Combat Style: Ranged Tier 1) Rapid Shot
 - Favored Enemy:
+- Calm as Death (boon from Toravoss)
+- Immolation (boon from Toravoss)
+*Note:* The boons received from Toravoss last for a year and a day as was agreed in the contract. Toravoss may command Castilliga to spread his influence during that time, but may not user her to deliver needless pain or suffering.
+
 
 **Equipment**
 - Backpack
