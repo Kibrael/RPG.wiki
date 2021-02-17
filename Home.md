@@ -22,12 +22,15 @@
 ### [Non-Player Characters](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters)
 - [Yrric](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters#yrric) A wizard of Sediv on detail in Viloc.
 - [Erg](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters#erg) a Sediv Armsman, known for willingness to be bribed and some drooling.
+- [Svek Forradare] Commander of the Sediv armsmen. Took the post after Thorin was removed.
 - [Oradar Hvryskin] Sub-commander of the Sediv armsmen.
 - [Gyrn the Trapper] A trapper who lives near Viloc with his daughter. He knows of the old ways and whys.
 - [Yarra] Gyrn's daughter, better in the wilds than other adolescents.
 - [Joppa] Farmer near the old Castle Viloc. Fren's husband, Arn's father.
 - [Fren] Farmer near old Castle Viloc. Joppa's wife, Arn's mother.
 - [Arn] Carves gourd lanterns to keep watch over the fields. Joppa and Fren's son.
+- [Gorsk] Sergeant armsman of Sediv. Respects Thorin.
+- [Vins Hraldec] Thorin's trainer and friend. Retired after Thorin's fall from status.
 
 ### [Monsters of Note](https://github.com/Kibrael/RPG/wiki/Monsters-Index)
 - [Skevmner](https://github.com/Kibrael/RPG/wiki/Monsters-Index#skevmner)
