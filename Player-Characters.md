@@ -1,6 +1,66 @@
 ## The Heroes of Viloc
 
 ### Thorin Greyspear
+**Attributes**
+- Strength: 
+- Dexterity:  
+- Constitution:  
+- Intelligence:
+- Wisdom: 
+- Charisma: 
+
+**Description**
+- Race: human
+- Class: 
+- Level: 3
+- Hair: 
+- Eyes: 
+- Height:
+- Weight:
+- Sex: 
+- Age: 
+- Alignment: Lawful Good
+
+**Combat**
+**Weapons**
+**Saves**
+- Fortitude: 
+- Reflex: 
+- Will: 
+
+**Money**
+- Platinum:
+- Gold: 15
+- Silver: 30
+- Copper: 28
+**Money**
+- Platinum:
+- Gold: 15
+- Silver: 30
+- Copper: 28
+
+|Skill|Rank|Stat|Items|Misc|Total|
+|-----|----|----|-----|----|-----|
+
+**Feats**
+- Calm as Death (boon from Toravoss)
+*Note:* The boons received from Toravoss last for a year and a day as was agreed in the contract. Toravoss may command Castilliga to spread his influence during that time, but may not user her to deliver needless pain or suffering.
+
+
+**Equipment**
+- Backpack
+- Oilskin
+- Herb Pack
+- Knife
+- Chalk
+- Candle x3 (hexbane infused)
+- Waterskin x2
+- Rations x5 days
+- Money Pouch
+- Oil Stone
+- Tinderbox & Striker
+- Rope 50'
+
 
 ### Castilliga
 **Attributes**
@@ -21,7 +81,7 @@
 - Weight: 150
 - Sex: Female
 - Age: 30
-- Alignment: Good
+- Alignment: Chaotic Good
 - Animal Friends
 
 **Combat**
