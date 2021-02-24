@@ -14,21 +14,24 @@ Activities are the actions done to earn the reward.
 **Rewards**
 The reward is an in game power or boost given to the player as recognition for their effort.
 
-### Tracking Alacrity Order
+### Alacrity Tracker
+*The mind, the spear into the future.*
 **Activities:**
-- During each combat (or other ordered event) keep track of play order and notify others of their turns.
-**Rewards**
-Boon: Once per session, change a combatant's Alacrity position to the position of your choice.  
+- track the order of turn-based play and notify others of their turns.
+**Boon:** Once per session, change a combatant's Alacrity position by one.  
 **Current Holder:** Castilliga
 
 ### Writing Session Notes
+*I drink and I know things.*
 **Activities**
-- Writing down session notes and making them available to others in the party.
+- Writing down session notes and making them available to the game master and others in the party.
 
 **Rewards**
-Boon: Once per session, succeed on an unopposed knowledge test.
+Boon: Gain the Bardic Knowledge class feature.
+**Current Holder:**
 
 ### Party Leader
+*With courage onward, together*
 **Activities**
 Providing clear story focus and direction to other players that moves the game forward more smoothly.
 
