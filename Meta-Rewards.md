@@ -28,7 +28,7 @@ The reward is an in game power or boost given to the player as recognition for t
 
 **Rewards**
 Boon: Gain the Bardic Knowledge class feature.
-**Current Holder:**
+**Current Holder:** Castilliga
 
 ### Party Leader
 *With courage onward, together*
@@ -36,7 +36,8 @@ Boon: Gain the Bardic Knowledge class feature.
 Providing clear story focus and direction to other players that moves the game forward more smoothly.
 
 **Rewards**
-Boon: Once per session allow a character to reroll a failed test if they are following the plan.  
+Once per session allow a character to reroll a failed test if they are following the plan.  
+
 **Current Holder:** Thorin Greyspear
 
 ## Activities and Curses
@@ -44,12 +45,14 @@ Boon: Once per session allow a character to reroll a failed test if they are fol
 When one of the activities on this list is done by the players, the Story Master draws a curse card to be used in any boon sequence.
 
 ### Do not Split the Party
+*The reckless, the foolhardy, all venturing to untold horror.*
 **Activities**
-- Being part of an action the splits the party in a dangerous situation (IE in a dungeon or wilderness environment, but not necessarily in a calm village)
-- Attempting to convince the party to split
+- Being part of an action that splits the party in a dangerous situation such as in a dungeon or wilderness environment, but not necessarily in a calm village.
+- Attempting to convince the party to split, oh ye great nefarious one.
 
 **Curses**
 - perception penalty
 - Will save penalty
 - Boons for enemies
 - Draw from boon deck of player that caused curse?
+

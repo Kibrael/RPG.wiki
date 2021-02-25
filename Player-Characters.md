@@ -148,3 +148,11 @@
 - Rope 50'
 - Small winter gourd carved with a jagged smile
 
+### Vromlen
+**Attributes**
+- Strength:   
+- Dexterity:   
+- Constitution:   
+- Intelligence: 
+- Wisdom: 
+- Charisma: 
