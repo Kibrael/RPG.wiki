@@ -1,5 +1,7 @@
 ## Game Title: [Då Som Nu För Alltid](https://www.youtube.com/watch?v=bubOcI11sps) (Then As Now Forever)
 
+![Cyrulea World Map](https://github.com/Kibrael/RPG/blob/master/maps/cyrulea_draft.png)
+
 ### [Episode Index](https://github.com/Kibrael/RPG/wiki/Campaign-Index:-Sediv)
 - [Episode 1](https://github.com/Kibrael/RPG/wiki/Episode-1-Some-Rise-Hungry)
 - [Episode 2](https://github.com/Kibrael/RPG/wiki/Episode-2-Power-of-Viloc)
