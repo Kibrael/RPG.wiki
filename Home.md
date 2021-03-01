@@ -19,7 +19,7 @@
 - [War Pennant of Viloc](https://github.com/Kibrael/RPG/wiki/Items-of-Sediv#war-pennant-of-viloc)
 - [Axe of Hirald Cremyr]
 - [Herb Pouch of Palla Tyrn]
-- [Pennant of Gamfren Wrennoc]
+- [Pendant of Gamfren Wrennoc]
 
 
 ### [Non-Player Characters](https://github.com/Kibrael/RPG/wiki/Non-Player-Characters)

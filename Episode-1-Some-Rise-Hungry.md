@@ -1,4 +1,4 @@
-## Episode 1: Episode 1 Some Rise Hungry
+## Episode 1: Some Rise Hungry
 
 ### Game Notes
 Thorin, Castilliga, and Garren, Armsmen of the Duke of Sediv, depart the town of Pyrsk, seat of the Barony of Pyrsk, to continue their assignment of counting the harvest and inspecting structures for the Duke of Sediv. A special focus is to be placed on military and defensive structures. Rumors of war in the east of the kingdom are spreading.
