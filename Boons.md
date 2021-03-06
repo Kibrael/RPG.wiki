@@ -16,7 +16,7 @@ Armor strength is increased, fatigue removed, damage reduction, stun resistance
 |Tier|Effect|
 |----|------|
 |1| **Strident Purpose** Exhaust this boon to remove a stun effect.|
-|1| **The Line Will Hold** Take the damage for an ally within 5 feet.|
+|1| **I Am The Shield Wall** Take the damage for an ally within 5 feet.|
 |2| **Bastion** Each round you may roll one fortitude save to ignore damage from a single attack DC 5 + damage received. This ability cannot be used to counter certain death, such as from crushing. (Passive)|
 |3||
 |4||
