@@ -12,7 +12,7 @@ Resistance to the Monmocht Morchti and bonuses to fighting it's monsters
 |5||
 
 ### A Fortress of Iron
-Armor strength is increased, fatigue removed, damage reduction, stun resistance
+The strength of death's purpose. The embrace of darkness grants reprieve from mortal worries. Toravoss grants to you the power to excise exhaustion, pain, and debility.
 |Tier|Effect|
 |----|------|
 |1| **Strident Purpose** Exhaust this boon to remove a stun effect.|
