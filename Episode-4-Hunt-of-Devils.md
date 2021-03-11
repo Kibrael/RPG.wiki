@@ -18,18 +18,11 @@ Above them, the sky turned grey. Southward, smoke covered the treeline. Streaks 
 
 "It's stopping. We should run for the trees, we can't stay here." Castilliga said. The smog was flowing down the ramp and into the open doorway. "We should close that." She smacked the release and the door lowered, blocking the smoke. It quickly filled the ramp where they stood. 
 
-"Let's go then. We'll die if we stay here." Castilliga watched the sky, counting after each meteorite shot past. When she reached a five count between them, she bolted north for the trees. Thorin and Garren ran after, hampered by their martial gear.
+"Let's go then. We'll die if we stay here." Castilliga watched the sky, counting after each meteorite shot past. When she reached a five count between them, she bolted north for the trees. Thorin and Garren ran after, hampered by their armor and heavy shields.
+
+Overhead the comet's path burned like a northward spear of fire. Shards of the inferno blistered the ground. Trees smoked and the ground smouldered, filling the forest with a choking smog. They rushed northward ahead of the roiling cloud and heat. Behind them the dead ran. Streams of smoke trailed from them when the broke ahead of the fogline. 
 
 
-exit crypt
-
-comet in sky, burning the fire trail has streamers of smoke splitting off to cover the landscape
-
-
-Leave cavalry crypt
-- Wolfwere tracks outside, circling it
-
-head back to viloc or camp
 pick up tracks to other scouts
 - find ambush site of other party
 	- bodies found, wolfwere tracks, corpses are sunken, dry with mouths stretched wide, eyes leathered open in horror
