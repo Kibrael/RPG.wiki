@@ -40,7 +40,7 @@ Use:
 Notes: 
 Diabolical Item
 
-### Light'sbane Flower
+### Light's bane Flower
 - anti good effects
 
 ### wolfsbane oil

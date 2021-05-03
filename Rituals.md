@@ -37,6 +37,26 @@ Creating a pathway strong enough to contain and xfer energy
 **Words**
 **Instructions**
 
+### Cleansing
+**Description**
+Purifies the energy, essence, or soul contained in the target of the ritual according to the dictates of Toravoss.
+**Symbols, Glyphs, and Runes**
+**Ingredients**
+
+**Words**
+**Instructions**
+
+### Offering
+**Description**
+Transfers the offering to the dark angel Toravoss.
+
+**Symbols, Glyphs, and Runes**
+
+**Ingredients**
+
+**Words**
+
+**Instructions**
 
 ### Conduit Transference
 **Description**
