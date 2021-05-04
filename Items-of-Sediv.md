@@ -24,7 +24,8 @@ Use: Charge attack, bonus x3 area if
 ### Pendant of Gamfren Wrennoc: 
 - **Use:** Command activated, concentration as a standard action or use magic device as a free action. DC 10 + 5 per tier, -5 DC if previous tier was active when activating the current tier.
 
-- **Powers:**
+- **Powers:**  
+
 |Tier|Effect|DC|
 |----|------|--|
 |1| Dim light sources within 60 feet to half strength|15|
@@ -32,7 +33,9 @@ Use: Charge attack, bonus x3 area if
 |3| Creates a cloud of darkness within 30 feet around the bearer, low light vision does not function|25 or 20 if Tier 2 active.|
 |4| Darkness becomes impenetrable to magic sight and clairvoyance effects.|30 or 25 if Tier 3 active.|
 |5| Bearer can manipulate the shape of the darkness. Crafting the shape is a free action for use magic device or a standard action for concentration.|35 or 30 if Tier 4 active.
-Description: A silver medallion engraved with a winged torch. It was last worn by Gamfren of house Wrennoc, a noble of Calla Viloc's time. He was a companion of Hirald Cremyr and Palla Tyrn.
+
+- **Description:** A silver medallion engraved with a winged torch. It was last worn by Gamfren of house Wrennoc, a noble of Calla Viloc's time. He was a companion of Hirald Cremyr and Palla Tyrn.
+
 - **Notes:**
      - Castilliga carries it
      - Identified by Yrric
