@@ -56,8 +56,9 @@ Use: Charge attack, bonus x3 area if
 ### Knight's Cold Iron Bastard Sword of Viloc
 
 ### Twin Shortblades of Binding
-Use: Melee weapon, ritual item
-Powers:
+- **Use:** Melee weapon, ritual item
+- **Powers:**  
+
 |Tier|Effect|
 |----|------|
 |0| Can be used in rituals of of Offering, Cleansing, and Transfference to manage souls captured by the swords|
@@ -66,5 +67,6 @@ Powers:
 |3||
 |4||
 |5||
-Description: A matched pair of enchanted swords forged of alloys made only in the darkness of the Tanchallas. They are matte black and do not reflect light.
-Notes:
+
+- **Description:** A matched pair of enchanted swords forged of alloys made only in the darkness of the Tanchallas. They are matte black and do not reflect light. When empty they convey their hunger and predatory aspect to the bearer. When full they convey sluggishness.
+- **Notes:**
